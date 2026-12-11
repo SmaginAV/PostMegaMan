@@ -93,6 +93,7 @@
               "events": {
                 "OnActivateRow": "ДеревоWorkSpaceПриАктивизацииСтроки",
                 "BeforeExpand": "ДеревоWorkSpaceПередРазворачиванием",
+                "BeforeCollapse": "ДеревоWorkSpaceПередСворачиванием",
                 "DragStart": "ДеревоWorkSpaceНачалоПеретаскивания",
                 "DragCheck": "ДеревоWorkSpaceПроверкаПеретаскивания",
                 "Drag": "ДеревоWorkSpaceПеретаскивание",

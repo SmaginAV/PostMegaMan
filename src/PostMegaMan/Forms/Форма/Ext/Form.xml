@@ -140,6 +140,7 @@
 								<Event name="OnActivateRow">ДеревоWorkSpaceПриАктивизацииСтроки</Event>
 								<Event name="DragStart">ДеревоWorkSpaceНачалоПеретаскивания</Event>
 								<Event name="BeforeExpand">ДеревоWorkSpaceПередРазворачиванием</Event>
+								<Event name="BeforeCollapse">ДеревоWorkSpaceПередСворачиванием</Event>
 								<Event name="Drag">ДеревоWorkSpaceПеретаскивание</Event>
 								<Event name="DragEnd">ДеревоWorkSpaceОкончаниеПеретаскивания</Event>
 							</Events>
